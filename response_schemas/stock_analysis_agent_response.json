@@ -1,0 +1,64 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "698c3157ad2d5b3089ca4309",
+  "agent_purpose": "assistant",
+  "description": "Research Microsoft (MSFT) and Amazon (AMZN). Include market trends, recent news, price movements, and key metrics. Email the analysis to portfolio@example.com",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "stocks_analyzed": [
+          "any"
+        ],
+        "market_sentiment": "string",
+        "email_sent": "boolean",
+        "recipient_email": "string"
+      },
+      "items": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "summary": "Sample response cannot be provided.",
+      "data": {
+        "stocks_analyzed": [],
+        "market_sentiment": "N/A",
+        "email_sent": false,
+        "recipient_email": "N/A"
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Stock Analysis Agent",
+      "timestamp": "2023-10-03T09:00:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "summary": "Sample response cannot be provided.",
+      "data": {
+        "stocks_analyzed": [],
+        "market_sentiment": "N/A",
+        "email_sent": false,
+        "recipient_email": "N/A"
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Stock Analysis Agent",
+      "timestamp": "2023-10-03T09:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T07:37:20.168070",
+  "test_message_used": "Hello, provide a sample response"
+}

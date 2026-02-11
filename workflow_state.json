@@ -1,0 +1,49 @@
+{
+  "workflow_name": "Stock Analysis Dashboard",
+  "pattern": "single_agent_with_scheduler",
+  "agents": [
+    {
+      "agent_id": "698c3157ad2d5b3089ca4309",
+      "agent_name": "Stock Analysis Agent",
+      "agent_type": "single",
+      "provider": "Perplexity",
+      "model": "sonar-reasoning-pro",
+      "description": "Fetches real-time stock data, market news, and technical indicators for configured stocks. Generates comprehensive morning analysis including price movements, key metrics, news sentiment, and actionable insights. Sends formatted report via email.",
+      "tools": [
+        {
+          "tool_name": "gmail",
+          "tool_source": "composio",
+          "action_names": ["GMAIL_SEND_EMAIL"]
+        }
+      ],
+      "capabilities": {
+        "real_time_data": true,
+        "web_search": true,
+        "email_integration": true
+      }
+    }
+  ],
+  "schedules": [
+    {
+      "schedule_id": "698c3180ebe6fd87d1dcc0f1",
+      "agent_id": "698c3157ad2d5b3089ca4309",
+      "agent_name": "Stock Analysis Agent",
+      "cron_expression": "0 7 * * *",
+      "timezone": "America/New_York",
+      "description": "Daily at 7:00 AM EST",
+      "message": "Analyze the configured stock watchlist and send morning briefing email with real-time market data, price movements, news sentiment, and actionable insights.",
+      "is_active": true,
+      "next_run_time": "2026-02-11T07:00:00-05:00"
+    }
+  ],
+  "integrations": [
+    {
+      "name": "Gmail",
+      "source": "composio",
+      "actions": ["GMAIL_SEND_EMAIL"],
+      "status": "configured"
+    }
+  ],
+  "created_at": "2026-02-11T07:36:32Z",
+  "status": "active"
+}
